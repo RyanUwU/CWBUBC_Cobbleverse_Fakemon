@@ -1,0 +1,260 @@
+{
+  "implemented": true,
+  "name": "type_titan",
+  "nationalPokedexNumber": 2026,
+  "primaryType": "flying",
+  "secondaryType": "steel",
+  "abilities": [
+    "eartheater",
+    "galewings",
+    "h:mirrorarmor"
+  ],
+  "baseStats": {
+    "hp": 90,
+    "attack": 100,
+    "defence": 125,
+    "special_attack": 85,
+    "special_defence": 90,
+    "speed": 90
+  },
+  "catchRate": 3,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 64,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 15,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "behaviour": {
+    "herd": {
+      "maxSize": "1",
+      "toleratedLeaders": [
+        {
+          "pokemon": "type_titan",
+          "tier": 1
+        }
+      ]
+    },
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-4"
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": false,
+      "willFlee": false
+    },
+    "moving": {
+      "walk": {
+        "walkSpeed": 0.3
+      },
+      "swim": {
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      },
+      "fly": {
+        "canFly": true
+      }
+    }
+  },
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "pokeblocks:gigantic_pokedoll_shiny_corviknight",
+        "quantityRange": "1-2",
+        "percentage": 66
+      },
+      {
+        "item": "pokeblocks:shiny_magikarp_fishbowl",
+        "percentage": 34
+      }
+    ]
+  },
+  "riding": {
+    "behaviours": {
+      "AIR": {
+        "key": "cobblemon:air/jet",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "60-85",
+          "JUMP": "50-75",
+          "SKILL": "65-90",
+          "SPEED": "70-95",
+          "STAMINA": "55-85"
+        }
+      },
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "35-55",
+          "JUMP": "50-75",
+          "SKILL": "65-90",
+          "SPEED": "35-55",
+          "STAMINA": "55-85"
+        }
+      }
+    },
+    "seats": [
+      {
+        "locator": "seat_1"
+      },
+      {
+        "locator": "seat_2"
+      }
+    ]
+  },
+  "moves": [
+    "1:gust",
+    "1:leer",
+    "1:splash",
+    "1:fakeout",
+    "5:payback",
+    "10:safeguard",
+    "15:wingattack",
+    "20:agility",
+    "25:ancientpower",
+    "30:suckerpunch",
+    "35:airslash",
+    "40:afteryou",
+    "42:willowisp",
+    "45:fierywrath",
+    "48:irondefense",
+    "50:nastyplot",
+    "52:bodypress",
+    "55:hurricane",
+    "58:roost",
+    "60:endure",
+    "62:darkestlariat",
+    "65:memento",
+    "68:wideguard",
+    "70:skyattack",
+    "72:shadowpunch",
+    "75:bravebird",
+    "78:thunderbolt",
+    "80:earthquake",
+    "85:volttackle",
+    "90:surgingstrikes",
+    "95:geomancy",
+    "tm:acrobatics",
+    "tm:aerialace",
+    "tm:afteryou",
+    "tm:agility",
+    "tm:airslash",
+    "tm:ancientpower",
+    "tm:assurance",
+    "tm:bodypress",
+    "tm:bravebird",
+    "tm:darkestlariat",
+    "tm:darkpulse",
+    "tm:dualwingbeat",
+    "tm:earthquake",
+    "tm:endure",
+    "tm:facade",
+    "tm:fakeout",
+    "tm:fly",
+    "tm:foulplay",
+    "tm:gigaimpact",
+    "tm:helpinghand",
+    "tm:hex",
+    "tm:hurricane",
+    "tm:hyperbeam",
+    "tm:hypervoice",
+    "tm:imprison",
+    "tm:irondefense",
+    "tm:lashout",
+    "tm:nastyplot",
+    "tm:painsplit",
+    "tm:payback",
+    "tm:protect",
+    "tm:raindance",
+    "tm:rest",
+    "tm:roost",
+    "tm:safeguard",
+    "tm:sandstorm",
+    "tm:scaryface",
+    "tm:shadowball",
+    "tm:shadowpunch",
+    "tm:skyattack",
+    "tm:sleeptalk",
+    "tm:snarl",
+    "tm:spite",
+    "tm:steelwing",
+    "tm:substitute",
+    "tm:suckerpunch",
+    "tm:sunnyday",
+    "tm:swift",
+    "tm:tailwind",
+    "tm:takedown",
+    "tm:taunt",
+    "tm:terablast",
+    "tm:thief",
+    "tm:thunderbolt",
+    "tm:uturn",
+    "tm:willowisp",
+    "tutor:aerialace",
+    "tutor:afteryou",
+    "tutor:ancientpower",
+    "tutor:bodypress",
+    "tutor:bravebird",
+    "tutor:darkestlariat",
+    "tutor:darkpulse",
+    "tutor:dualwingbeat",
+    "tutor:earthquake",
+    "tutor:fakeout",
+    "tutor:foulplay",
+    "tutor:gigaimpact",
+    "tutor:helpinghand",
+    "tutor:hyperbeam",
+    "tutor:hypervoice",
+    "tutor:irondefense",
+    "tutor:lashout",
+    "tutor:painsplit",
+    "tutor:rest",
+    "tutor:roost",
+    "tutor:shadowball",
+    "tutor:shadowpunch",
+    "tutor:skyattack",
+    "tutor:sleeptalk",
+    "tutor:snarl",
+    "tutor:spite",
+    "tutor:suckerpunch",
+    "tutor:swift",
+    "tutor:tailwind",
+    "tutor:thunderbolt",
+    "tutor:willowisp",
+    "legacy:round",
+    "legacy:snore"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.type_titan.desc1",
+    "cobblemon.species.type_titan.desc2"
+  ],
+  "preEvolution": "moltres galarian",
+  "baseScale": 1,
+  "hitbox": {
+    "width": 3.5,
+    "height": 5.0,
+    "fixed": false
+  },
+  "baseFriendship": 0,
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "height": 50,
+  "weight": 9500,
+  "aspects": [],
+  "cannotDynamax": false
+}

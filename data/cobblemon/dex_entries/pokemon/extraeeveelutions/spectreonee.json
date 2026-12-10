@@ -1,0 +1,16 @@
+{
+    "id": "cobblemon:spectreonee",
+    "speciesId": "cobblemon:spectreonee",
+    "displayAspects": [],
+    "conditionAspects": [],
+    "forms": [
+      {
+        "displayForm": "Normal",
+        "unlockForms": [
+          "Normal"
+        ]
+      }
+    ],
+    "variations": []
+  }
+  

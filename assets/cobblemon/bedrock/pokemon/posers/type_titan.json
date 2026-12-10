@@ -1,0 +1,113 @@
+{
+  "head": "Head",
+  "portraitScale": 0.42,
+  "portraitTranslation": [
+    0,
+    1.95,
+    0
+  ],
+  "profileScale": 0.18,
+  "profileTranslation": [
+    0,
+    1.15,
+    0
+  ],
+  "animations": {
+    "faint": "q.bedrock_primary('type_titan', 'faint')",
+    "cry": "q.bedrock_stateful('type_titan', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'ground_idle')"
+      ]
+    },
+    "battle-flying": {
+      "poseTypes": [
+        "HOVER",
+        "FLY",
+        "GLIDE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'air_fly')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'ground_walk')"
+      ]
+    },
+    "float": {
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'air_fly')"
+      ]
+    },
+    "hover": {
+      "poseName": "hover",
+      "poseTypes": [
+        "HOVER"
+      ],
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'air_fly')"
+      ]
+    },
+    "swim": {
+      "poseTypes": [
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'air_fly')"
+      ]
+    },
+    "fly": {
+      "poseName": "fly",
+      "poseTypes": [
+        "FLY",
+        "GLIDE"
+      ],
+      "animations": [
+        "q.look('Head')",
+        "q.bedrock('type_titan', 'air_fly')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('type_titan', 'sleep')"
+      ]
+    }
+  },
+  "rootBone": "root"
+}

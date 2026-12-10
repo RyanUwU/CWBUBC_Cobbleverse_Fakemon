@@ -1,0 +1,37 @@
+{
+  "target": "cobblemon:type_titan",
+  "riding": {
+    "behaviours": {
+      "AIR": {
+        "key": "cobblemon:air/jet",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "55-80",
+          "JUMP": "50-75",
+          "SKILL": "60-85",
+          "SPEED": "190-190",
+          "STAMINA": "50-80"
+        }
+      },
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "35-55",
+          "JUMP": "50-75",
+          "SKILL": "65-90",
+          "SPEED": "35-55",
+          "STAMINA": "55-85"
+        }
+      }
+    },
+    "seats": [
+      {
+        "locator": "seat_1"
+      },
+      {
+        "locator": "seat_2"
+      }
+    ]
+  }
+}

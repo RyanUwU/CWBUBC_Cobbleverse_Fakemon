@@ -1,0 +1,16 @@
+{
+    "id": "cobblemon:aereonee",
+    "speciesId": "cobblemon:aereonee",
+    "displayAspects": [],
+    "conditionAspects": [],
+    "forms": [
+      {
+        "displayForm": "Normal",
+        "unlockForms": [
+          "Normal"
+        ]
+      }
+    ],
+    "variations": []
+  }
+  
