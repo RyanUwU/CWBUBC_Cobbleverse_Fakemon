@@ -1,0 +1,20 @@
+{
+  "effects": [
+    {
+      "chance": 1.0,
+      "type": "cobblemon:bite_time",
+      "value": 1.0
+    },
+    {
+      "chance": 1.0,
+      "type": "cobblemon:rarity_bucket",
+      "value": 10
+    },
+    {
+      "chance": 1.0,
+      "type": "cobblemon:shiny_reroll",
+      "value": 23.0
+    }
+  ],
+  "item": "cobblecuisine:candied_nanab_berry"
+}
