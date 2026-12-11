@@ -8,7 +8,7 @@
           "id": "moltres_galarian_custom_fusion",
           "variant": "item_interact",
           "result": "cobblemon:type_titan",
-          "consumeHeldItem": true,
+          "consumeHeldItem": false,
           "requiredContext": "mega_showdown:dna_splicers",
           "requirements": [
             {
