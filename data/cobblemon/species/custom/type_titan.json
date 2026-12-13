@@ -18,7 +18,7 @@
     "speed": 90
   },
   "catchRate": 3,
-  "maleRatio": 0.5,
+  "maleRatio": -1,
   "shoulderMountable": false,
   "baseExperienceYield": 64,
   "experienceGroup": "medium_slow",
