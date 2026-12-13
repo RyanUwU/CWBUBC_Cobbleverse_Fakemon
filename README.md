@@ -17,9 +17,9 @@ Spawn Locations - Swamp biomes, with access to the sky. Ultra-rare, levels 18-40
 
 Evolution Method: Level up Eevee at level 24 or higher with Muk in the party.
 
--# Acideon like to roll around in the muddy dirt within the swamps they live in, in effort to strengthen their poisonous capabilities. The orb on their tail is the source of the toxins they inject into their opponents
+- Acideon like to roll around in the muddy dirt within the swamps they live in, in effort to strengthen their poisonous capabilities. The orb on their tail is the source of the toxins they inject into their opponents
 
--# The orb at the end of Acideon's Tail is so poisonous that even lightly touching it can cause life-long damage.
+- The orb at the end of Acideon's Tail is so poisonous that even lightly touching it can cause life-long damage.
 
 ### Learnset:
 
@@ -68,9 +68,9 @@ Spawn Locations - Meadows and Windswept Hills, with access to the sky. Ultra-rar
 
 Evolution Method: Use an Air Balloon on Eevee.
 
--# Aereon like to swim amongst the clouds alongside other Flying-type Pokemon, similar to it's ocean counterpart Vaporeon, Aereon can turn into clouds as a defense mechanism.
+- Aereon like to swim amongst the clouds alongside other Flying-type Pokemon, similar to it's ocean counterpart Vaporeon, Aereon can turn into clouds as a defense mechanism.
 
--# The clouds imbued within Aereon's fur can change properties based on the Aereon's emotion, becoming stormy, hot, or cold.
+- The clouds imbued within Aereon's fur can change properties based on the Aereon's emotion, becoming stormy, hot, or cold.
 
 ### Learnset:
 
@@ -124,9 +124,9 @@ Spawn Locations - Overworld, with access to the sky and nearby iron blocks and r
 
 Evolution Method: Use a Redstone Block on Eevee while it holds a Lever. The held Lever is consumed.
 
--# Rumor has it, when an Automeon takes a fatal blow in battle, it's eyes flicker in a sporadic pattern, no one has deciphered what it means.
+- Rumor has it, when an Automeon takes a fatal blow in battle, it's eyes flicker in a sporadic pattern, no one has deciphered what it means.
 
--# Automeon was only recently discovered, people had originally thought it was a result of the incidents that happened in Paldea, but now scientists send them expiditions.
+- Automeon was only recently discovered, people had originally thought it was a result of the incidents that happened in Paldea, but now scientists send them expiditions.
 
 ### Learnset:
 
@@ -180,9 +180,9 @@ Spawn Locations - Windswept Savanna, with access to the sky. Ultra-rare, levels 
 
 Evolution Method: Level up Eevee at level 36 or higher while holding a Focus Band. The held item is consumed.
 
--# When an Eevee becomes inspired by a fighters spirit, it starts training for many years, Eventually becoming a Champeon,
+- When an Eevee becomes inspired by a fighters spirit, it starts training for many years, Eventually becoming a Champeon,
 
--# Champeon like to train out in tall mountains with each other, as to not disturb any towns or cities.
+- Champeon like to train out in tall mountains with each other, as to not disturb any towns or cities.
 
 ### Learnset:
 
@@ -234,9 +234,9 @@ Spawn Locations - Badlands with access to the sky (ultra-rare), or abyss-tagged 
 
 Evolution Method: Level up Eevee in the Deep Dark while holding a Lantern. The held item is consumed.
 
--# Dungeon lurk in the deepest depths of the caves, where some trainers may never step foot, the lantern hanging from their tail can be used as a lure for other Pokemon that lurk within the dark.
+- Dungeon lurk in the deepest depths of the caves, where some trainers may never step foot, the lantern hanging from their tail can be used as a lure for other Pokemon that lurk within the dark.
 
--# When a trainer gets lost in a cave, Dungeon use their lanterns to help guide Trainers back to the entrance of the cave, Sometimes Dungeon like to join that Trainer on their journey.
+- When a trainer gets lost in a cave, Dungeon use their lanterns to help guide Trainers back to the entrance of the cave, Sometimes Dungeon like to join that Trainer on their journey.
 
 ### Learnset:
 
@@ -287,9 +287,9 @@ Spawn Locations - Overworld, natural spawn preset, with access to the sky. Ultra
 
 Evolution Method: Level up Eevee with 255 friendship while it knows Last Resort.
 
--# When an Eevee goes unevolved for long enough, it grows naturally on its own, gaining better stamina, and battling capabilities, Scientists jokingly called these matured Eevees, 'Eeveeon', When more of them started to appear, it became a common name for these Pokemon.
+- When an Eevee goes unevolved for long enough, it grows naturally on its own, gaining better stamina, and battling capabilities, Scientists jokingly called these matured Eevees, 'Eeveeon', When more of them started to appear, it became a common name for these Pokemon.
 
--# Eeveeon are very closely tied to a mythical Eevee variant that can utilize every type, Wyveon have respect towards Eeveeon for this fact, Wyveon will tend to gift special stones, and access to their territories to make peace with Eeveeon.
+- Eeveeon are very closely tied to a mythical Eevee variant that can utilize every type, Wyveon have respect towards Eeveeon for this fact, Wyveon will tend to gift special stones, and access to their territories to make peace with Eeveeon.
 
 ### Learnset:
 
@@ -344,9 +344,9 @@ Spawn Locations - No natural spawn entry in this pack.
 
 Evolution Method: Level up Eevee after it defeats one of each: Vaporeon, Flareon, Jolteon, Umbreon, Espeon, Leafeon, Glaceon, Sylveon, Acideon, Aereon, Automeon, Champeon, Dungeon, Eeveeon, Hiveon, Minereon, Spectreon and Wyveon.
 
--# When an Eevee has trained against the masters of every element, its genetic code is able to find itself capable of becoming anything, but sometimes.. very rarely.. that Eevee can become everything.
+- When an Eevee has trained against the masters of every element, its genetic code is able to find itself capable of becoming anything, but sometimes.. very rarely.. that Eevee can become everything.
 
--# Evereon, only known through mythos, recently has made a reappearance in modern-day society, after a very strong Eevee was able to train and take on its evolutionary counterparts, rebirthing the legend into the Eevees soul, evolving it into Evereon.
+- Evereon, only known through mythos, recently has made a reappearance in modern-day society, after a very strong Eevee was able to train and take on its evolutionary counterparts, rebirthing the legend into the Eevees soul, evolving it into Evereon.
 
 ### Learnset:
 
@@ -400,9 +400,9 @@ Spawn Locations - Overworld, with access to the sky and nearby beehives and bee 
 
 Evolution Method: Level up Eevee while holding a Beehive with Beedrill in the party. The held item is consumed.
 
--# Hiveon like to camp out in trees, with their beehive-like tails hanging from the leaves, their tail attracts unsuspecting Bewear, and injects them with a strong poison
+- Hiveon like to camp out in trees, with their beehive-like tails hanging from the leaves, their tail attracts unsuspecting Bewear, and injects them with a strong poison
 
--# The pollen Hiveon collect come from flowering Oran Berries, The pollen can ironically be used by Hiveon to create an intense poison.
+- The pollen Hiveon collect come from flowering Oran Berries, The pollen can ironically be used by Hiveon to create an intense poison.
 
 ### Learnset:
 
@@ -456,9 +456,9 @@ Spawn Locations - Overworld excluding abyss-tagged biomes. Underground preset, b
 
 Evolution Method: Level up Eevee in Dripstone Caves while holding an Iron Pickaxe. The held item is consumed.
 
--# Minereon use the spike protruding from the end of their tail to carve out ores and gemstones from caves, and the metal-like tips on their ears to clear off excess rock. Their eyes allow them to clearly see what they're trying to mine while deep within the caves.
+- Minereon use the spike protruding from the end of their tail to carve out ores and gemstones from caves, and the metal-like tips on their ears to clear off excess rock. Their eyes allow them to clearly see what they're trying to mine while deep within the caves.
 
--# When threatened, Minereon slam their tail into the ground, causing sharp rocks to shoot up around it, which it then swings it's tail to hit the rocks towards it's enemy.
+- When threatened, Minereon slam their tail into the ground, causing sharp rocks to shoot up around it, which it then swings it's tail to hit the rocks towards it's enemy.
 
 ### Learnset:
 
@@ -511,9 +511,9 @@ Spawn Locations - Magical biomes with access to the sky and light level 0 (ultra
 
 Evolution Method: Level up Eevee with at least 160 friendship in a Soul Sand Valley.
 
--# Spectreon tend to lurk in dark forests, awaiting for the day that their trainer will come back for them, Most of them aren't even aware that they have passed away, and will lurk forever.
+- Spectreon tend to lurk in dark forests, awaiting for the day that their trainer will come back for them, Most of them aren't even aware that they have passed away, and will lurk forever.
 
--# When wild Spectreon meet a trainer, they are initially hostile, but if the trainer shows it cares, then Spectreon will grow an intense bond with that trainer, most Spectreon were once abandoned Eevees.
+- When wild Spectreon meet a trainer, they are initially hostile, but if the trainer shows it cares, then Spectreon will grow an intense bond with that trainer, most Spectreon were once abandoned Eevees.
 
 ### Learnset:
 
@@ -565,9 +565,9 @@ Spawn Locations - Peak biomes excluding snowy biomes, with access to the sky. Ul
 
 Evolution Method: Level up Eevee with at least 160 friendship in the End.
 
--# The crystals embedded into Wyveon's body are actually hardened scales, when it feels threatened, Wyveon can shoot these scales towards its enemy. Wyveon are also very territorial
+- The crystals embedded into Wyveon's body are actually hardened scales, when it feels threatened, Wyveon can shoot these scales towards its enemy. Wyveon are also very territorial
 
--# Wyveon tend to bring different evolutionary stones to ruins, in attempts to summon a mythical Eevee, one that has harnessed every element.
+- Wyveon tend to bring different evolutionary stones to ruins, in attempts to summon a mythical Eevee, one that has harnessed every element.
 
 ### Learnset:
 
@@ -620,9 +620,9 @@ Spawn Locations - No natural spawn entry in this pack.
 
 Evolution Method: Use DNA Splicers on Galarian Moltres while it holds the Red Orb and Corviknight is in the party. The Red Orb is not consumed. Rain Dance is mentioned in the lore but is not a configured evolution requirement.
 
--# After the events of Omega Ruby, Team Magma set off across the world in search of something to empower their goal to expand land across the world; whilst attempting to locate a new base of operations, they caught many Pokémon from different regions, found peace in the Alolan Islands, and participated in tests working in tandem with the Aether Foundation, discovering information about Ultra Beasts, alternate realities and more. Still, the Alolan Islands were too cramped, with factions vying for power. Hence, Team Magma began looking for a new, more permanent region to settle in, eventually setting up a small facility in the Galar Region
+- After the events of Omega Ruby, Team Magma set off across the world in search of something to empower their goal to expand land across the world; whilst attempting to locate a new base of operations, they caught many Pokémon from different regions, found peace in the Alolan Islands, and participated in tests working in tandem with the Aether Foundation, discovering information about Ultra Beasts, alternate realities and more. Still, the Alolan Islands were too cramped, with factions vying for power. Hence, Team Magma began looking for a new, more permanent region to settle in, eventually setting up a small facility in the Galar Region
 
--# It was in Galar they started putting together the knowledge they had accumulated over the last few years: DNA Splicing, the effects of the Red Orb, and a small secret they had found in Galar, a unique variant of the legendary bird Moltres, forcibly fusing it with a Corviknight, with the learned move Rain Dance, whilst Moltres held the Red Orb, alongside miscellaneous other DNA. Not many survived the carnage caused by the new Pokémon created in that lab, but the Pokémon was observed, logged, and destroyed. Team Magma eventually recovered the Red Orb, but not much else is known other than the designation they gave it: 'Type: Titan'
+- It was in Galar they started putting together the knowledge they had accumulated over the last few years: DNA Splicing, the effects of the Red Orb, and a small secret they had found in Galar, a unique variant of the legendary bird Moltres, forcibly fusing it with a Corviknight, with the learned move Rain Dance, whilst Moltres held the Red Orb, alongside miscellaneous other DNA. Not many survived the carnage caused by the new Pokémon created in that lab, but the Pokémon was observed, logged, and destroyed. Team Magma eventually recovered the Red Orb, but not much else is known other than the designation they gave it: 'Type: Titan'
 
 ### Learnset:
 
