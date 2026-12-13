@@ -1,34 +1,91 @@
+
+
+
 {
-  "species": "cobblemon:type_titan",
-  "order": 0,
-  "variations": [
+"species": "cobblemon:type_titan",
+"order": 0,
+"variations": [
+{
+  "aspects": [],
+  "poser": "cobblemon:type_titan",
+  "model": "cobblemon:type_titan.geo",
+  "texture": "cobblemon:textures/pokemon/type_titan/type_titan.png",
+  "layers": [
     {
-      "aspects": [],
-      "poser": "cobblemon:type_titan",
-      "model": "cobblemon:type_titan.geo",
-      "texture": "cobblemon:textures/pokemon/type_titan/type_titan.png",
-      "layers": [
-        {
-          "name": "emissive",
-          "emissive": true,
-          "texture": "cobblemon:textures/pokemon/type_titan/type_titan_emissive.png",
-          "translucent": true
-        }
-      ]
+      "name": "emissive",
+      "emissive": true,
+      "texture": "cobblemon:textures/pokemon/type_titan/type_titan_emissive.png",
+      "translucent": true
     },
     {
-      "aspects": [
-        "shiny"
-      ],
-      "texture": "cobblemon:textures/pokemon/type_titan/type_titan_shiny.png",
-      "layers": [
-        {
-          "name": "emissive",
-          "emissive": true,
-          "texture": "cobblemon:textures/pokemon/type_titan/type_titan_shiny_emissive.png",
-          "translucent": true
-        }
-      ]
+      "name": "animated_flames",
+      "emissive": true,
+      "translucent": true,
+      "texture": {
+        "frames": [
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_00.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_01.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_02.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_03.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_04.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_05.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_06.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_07.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_08.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_09.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_10.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_11.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_12.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_13.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_14.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_15.png"
+        ],
+        "fps": 12,
+        "loop": true
+      }
     }
   ]
+},
+{
+  "aspects": [
+    "shiny"
+  ],
+  "texture": "cobblemon:textures/pokemon/type_titan/type_titan_shiny.png",
+  "layers": [
+    {
+      "name": "emissive",
+      "emissive": true,
+      "texture": "cobblemon:textures/pokemon/type_titan/type_titan_shiny_emissive.png",
+      "translucent": true
+    },
+    {
+      "name": "animated_flames",
+      "emissive": true,
+      "translucent": true,
+      "texture": {
+        "frames": [
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_00.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_01.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_02.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_03.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_04.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_05.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_06.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_07.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_08.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_09.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_10.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_11.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_12.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_13.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_14.png",
+          "cobblemon:textures/pokemon/type_titan/flames/type_titan_shiny_15.png"
+        ],
+        "fps": 12,
+        "loop": true
+      }
+    }
+  ]
+}
+]
 }
