@@ -1,7 +1,5 @@
 # CWBUBC Cobbleverse Fakemon
 
-A reference for all 12 custom Pokémon in the datapack. Spawn and evolution information reflects the configured JSON files. Move lists describe configured learnsets, not a guarantee that every move or acquisition method is supported by the installed mods.
-
 ## Acideon - Poison Type
 
 HP - 95  
