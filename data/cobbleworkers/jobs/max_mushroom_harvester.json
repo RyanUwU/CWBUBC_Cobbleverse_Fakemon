@@ -1,0 +1,39 @@
+{
+  "id": "max_mushroom_harvester",
+  "enabled": true,
+  "cooldown": 120,
+  "cooldown_scope": "PER_ENTITY",
+  "requirements": {
+    "species": [
+      "paras",
+      "parasect",
+      "shroomish",
+      "breloom",
+      "foongus",
+      "amoonguss",
+      "morelull",
+      "shiinotic"
+    ]
+  },
+  "components": [
+    {
+      "type": "cobbleworkers:navigation",
+      "target": {
+        "block": "mega_showdown:max_mushroom",
+        "properties": {
+          "age": "max"
+        }
+      }
+    },
+    {
+      "type": "cobbleworkers:loot_generation",
+      "context": "BLOCK_BREAK"
+    },
+    {
+      "type": "cobbleworkers:mutate_property",
+      "mutations": {
+        "age": 0
+      }
+    }
+  ]
+}
