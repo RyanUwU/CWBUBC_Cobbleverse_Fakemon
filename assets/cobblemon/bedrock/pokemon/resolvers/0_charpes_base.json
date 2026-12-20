@@ -7,14 +7,26 @@
       "poser": "cobblemon:charpes",
       "model": "cobblemon:charpes.geo",
       "texture": "cobblemon:textures/pokemon/charpes/charpes.png",
-      "layers": []
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "translucent": true,
+          "texture": "cobblemon:textures/pokemon/charpes/charpes_emissive.png"
+        }
+      ]
     },
     {
-      "aspects": [
-        "shiny"
-      ],
+      "aspects": ["shiny"],
       "texture": "cobblemon:textures/pokemon/charpes/charpes_shiny.png",
-      "layers": []
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "translucent": true,
+          "texture": "cobblemon:textures/pokemon/charpes/charpes_shiny_emissive.png"
+        }
+      ]
     }
   ]
 }
