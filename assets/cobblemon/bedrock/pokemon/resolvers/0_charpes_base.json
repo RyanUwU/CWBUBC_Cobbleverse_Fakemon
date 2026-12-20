@@ -1,0 +1,20 @@
+{
+  "species": "cobblemon:charpes",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:charpes",
+      "model": "cobblemon:charpes.geo",
+      "texture": "cobblemon:textures/pokemon/charpes/charpes.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/charpes/charpes_shiny.png",
+      "layers": []
+    }
+  ]
+}

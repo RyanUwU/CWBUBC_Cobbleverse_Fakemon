@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:charpes",
+  "speciesId": "cobblemon:charpes",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": [
+        "Normal"
+      ]
+    }
+  ],
+  "variations": []
+}

@@ -28,5 +28,9 @@
   "cobblemon.species.dungeon.desc2": "Quand Donjonli se sent seul dans les caves, il taille des roches pour se faire une statue en pierre qu'il considère étant comme son ami, Quand la lumière de la lanterne au bout de la queue d'un Donjonli s'éteind, c'est qu'il est mort.",
   "cobblemon.species.eeveeon.name": "Évolili",
   "cobblemon.species.eeveeon.desc1": "Quand un Évoli n'évolue pas pendant longtemps, son ADN se stabilise et il grandit par lui-même, obtenant une meilleure endurance et de meilleures capacitées de combat, Les scientifiques l'appelait 'Évolili' comme blague, mais quand plusieurs d'eux appaîssent, ce nom est develu son nom commun.",
-  "cobblemon.species.eeveeon.desc2": "Il y a des débats pour son nom, si cela doit être 'Évolili', 'Normali', 'Évomax' ou d'autres noms. Finalement, 'Évolili' a été choisi cat il était plus rigolo."
- }
+  "cobblemon.species.eeveeon.desc2": "Il y a des débats pour son nom, si cela doit être 'Évolili', 'Normali', 'Évomax' ou d'autres noms. Finalement, 'Évolili' a été choisi cat il était plus rigolo.",
+  "cobblemon.species.charpes.name": "Charpes",
+  "cobblemon.species.charpes.desc1": "Les Charpes parcourent le Nether à la recherche de pierres chaudes. Ils emmagasinent la chaleur dans les crêtes de leur dos et à la pointe de leur queue.",
+  "cobblemon.species.charpes.desc2": "Menacé, un Charpes frappe de sa queue brûlante pour affaiblir son adversaire avant de bondir sur lui. Il partage volontiers sa chaleur avec un Dresseur en qui il a confiance.",
+  "cobblemon.ui.pokedex.region.cwbubc_fakemon": "Fakemon CWBUBC"
+}

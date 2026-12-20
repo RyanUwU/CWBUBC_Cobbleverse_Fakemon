@@ -670,3 +670,57 @@ Aerial Ace, After You, Ancient Power, Body Press, Brave Bird, Darkest Lariat, Da
 Round, Snore
 
 ---
+
+
+## Charpes - Fire/Normal Type
+
+HP - 85  
+ATK - 105  
+DEF - 75  
+SpATK - 65  
+SpDEF - 80  
+SPD - 105  
+BST - 515
+
+Ability - Flash Fire, Flame Body  
+Hidden Ability - Reckless
+
+Spawn Locations - Grounded spawns anywhere in the Nether. Rare, levels 18-34.
+
+Evolution Method: None; Charpes is a standalone species.
+
+- Charpes roam the Nether in search of warm stone, storing heat within the ridges along their backs and the tips of their tails.
+
+- When threatened, a Charpes lashes its heated tail to weaken its opponent before darting in for a powerful strike. When it trusts a Trainer, it will happily share its warmth.
+
+### Learnset:
+
+**Levels:**
+
+1 - Tackle, Growl, Ember, Fake Out, Helping Hand  
+5 - Quick Attack  
+9 - Bite  
+13 - Flame Charge  
+18 - Fire Fang  
+24 - Body Slam  
+30 - Crunch  
+34 - Will-O-Wisp  
+36 - Fire Lash  
+40 - Morning Sun  
+44 - Flare Blitz  
+48 - Double-Edge  
+52 - U-turn  
+56 - Protect  
+60 - Taunt  
+
+**TMs:**
+
+Agility, Body Slam, Crunch, Double-Edge, Endure, Facade, Fire Fang, Fire Blast, Flame Charge, Flamethrower, Flare Blitz, Giga Impact, Heat Wave, Helping Hand, Hyper Beam, Hyper Voice, Overheat, Protect, Rest, Roar, Scary Face, Sleep Talk, Snarl, Substitute, Sunny Day, Swift, Take Down, Taunt, Tera Blast, Thief, U-turn, Wild Charge, Will-O-Wisp
+
+### Suggested Builds
+
+- Casual: Fire Lash, Body Slam, Crunch, Morning Sun. Flash Fire or Flame Body give passive benefits without requiring an intricate strategy.
+- Offensive: Reckless, Jolly, 252 Attack / 252 Speed / 4 HP, with Flare Blitz, Double-Edge, Wild Charge and U-turn. Choice Band provides stronger attacks; Heavy-Duty Boots allow safer switches. The recoil moves are powerful but costly.
+- Utility: Flash Fire or Flame Body, Fire Lash, Will-O-Wisp, Morning Sun and U-turn. Use burns and defence drops to create opportunities for teammates. In doubles, Fake Out, Helping Hand and Protect are alternatives.
+
+---

@@ -1,0 +1,119 @@
+{
+  "implemented": true,
+  "name": "charpes",
+  "nationalPokedexNumber": 2027,
+  "primaryType": "fire",
+  "secondaryType": "normal",
+  "abilities": [
+    "flashfire",
+    "flamebody",
+    "h:reckless"
+  ],
+  "baseStats": {
+    "hp": 85,
+    "attack": 105,
+    "defence": 75,
+    "special_attack": 65,
+    "special_defence": 80,
+    "speed": 105
+  },
+  "catchRate": 60,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "forms": [],
+  "baseExperienceYield": 170,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 25,
+  "eggGroups": [
+    "field"
+  ],
+  "behaviour": {
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "walkSpeed": 0.35
+      },
+      "swim": {
+        "avoidsWater": true,
+        "canSwimInLava": true,
+        "canBreatheUnderlava": true,
+        "hurtByLava": false
+      }
+    }
+  },
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:ember",
+    "1:fakeout",
+    "1:helpinghand",
+    "5:quickattack",
+    "9:bite",
+    "13:flamecharge",
+    "18:firefang",
+    "24:bodyslam",
+    "30:crunch",
+    "34:willowisp",
+    "36:firelash",
+    "40:morningsun",
+    "44:flareblitz",
+    "48:doubleedge",
+    "52:uturn",
+    "56:protect",
+    "60:taunt",
+    "tm:agility",
+    "tm:bodyslam",
+    "tm:crunch",
+    "tm:doubleedge",
+    "tm:endure",
+    "tm:facade",
+    "tm:firefang",
+    "tm:fireblast",
+    "tm:flamecharge",
+    "tm:flamethrower",
+    "tm:flareblitz",
+    "tm:gigaimpact",
+    "tm:heatwave",
+    "tm:helpinghand",
+    "tm:hyperbeam",
+    "tm:hypervoice",
+    "tm:overheat",
+    "tm:protect",
+    "tm:rest",
+    "tm:roar",
+    "tm:scaryface",
+    "tm:sleeptalk",
+    "tm:snarl",
+    "tm:substitute",
+    "tm:sunnyday",
+    "tm:swift",
+    "tm:takedown",
+    "tm:taunt",
+    "tm:terablast",
+    "tm:thief",
+    "tm:uturn",
+    "tm:wildcharge",
+    "tm:willowisp"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.charpes.desc1",
+    "cobblemon.species.charpes.desc2"
+  ],
+  "baseScale": 0.85,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.1,
+    "fixed": false
+  },
+  "baseFriendship": 50,
+  "evYield": {
+    "attack": 1,
+    "speed": 1
+  },
+  "height": 10,
+  "weight": 270,
+  "evolutions": []
+}

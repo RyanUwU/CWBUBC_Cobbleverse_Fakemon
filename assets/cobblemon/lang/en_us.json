@@ -42,5 +42,9 @@
   "cobblemon.species.evereon.name": "Evereon",
   "cobblemon.species.evereon.desc1": "When an Eevee has trained against the masters of every element, its genetic code is able to find itself capable of becoming anything, but sometimes.. very rarely.. that Eevee can become everything.",
   "cobblemon.species.evereon.desc2": "Evereon, only known through mythos, recently has made a reappearance in modern-day society, after a very strong Eevee was able to train and take on its evolutionary counterparts, rebirthing the legend into the Eevees soul, evolving it into Evereon.",
-  "cobblemon.ui.pokedex.region.extraeeveelutions": "Extra Eeveelutions"
+  "cobblemon.ui.pokedex.region.extraeeveelutions": "Extra Eeveelutions",
+  "cobblemon.species.charpes.name": "Charpes",
+  "cobblemon.species.charpes.desc1": "Charpes roam the Nether in search of warm stone, storing heat within the ridges along their backs and the tips of their tails.",
+  "cobblemon.species.charpes.desc2": "When threatened, a Charpes lashes its heated tail to weaken its opponent before darting in for a powerful strike. When it trusts a Trainer, it will happily share its warmth.",
+  "cobblemon.ui.pokedex.region.cwbubc_fakemon": "CWBUBC Fakemon"
 }
