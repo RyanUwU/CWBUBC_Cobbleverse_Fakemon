@@ -1,5 +1,7 @@
 # CWBUBC Cobbleverse Fakemon
 
+Reference for 14 custom Pokémon. Dinoeon is a CWBUBC Fakemon; the Extra Eeveelutions content is included for server compatibility.
+
 ## Acideon - Poison Type
 
 HP - 95  
@@ -717,10 +719,51 @@ Evolution Method: None; Charpes is a standalone species.
 
 Agility, Body Slam, Crunch, Double-Edge, Endure, Facade, Fire Fang, Fire Blast, Flame Charge, Flamethrower, Flare Blitz, Giga Impact, Heat Wave, Helping Hand, Hyper Beam, Hyper Voice, Overheat, Protect, Rest, Roar, Scary Face, Sleep Talk, Snarl, Substitute, Sunny Day, Swift, Take Down, Taunt, Tera Blast, Thief, U-turn, Wild Charge, Will-O-Wisp
 
-### Suggested Builds
+---
 
-- Casual: Fire Lash, Body Slam, Crunch, Morning Sun. Flash Fire or Flame Body give passive benefits without requiring an intricate strategy.
-- Offensive: Reckless, Jolly, 252 Attack / 252 Speed / 4 HP, with Flare Blitz, Double-Edge, Wild Charge and U-turn. Choice Band provides stronger attacks; Heavy-Duty Boots allow safer switches. The recoil moves are powerful but costly.
-- Utility: Flash Fire or Flame Body, Fire Lash, Will-O-Wisp, Morning Sun and U-turn. Use burns and defence drops to create opportunities for teammates. In doubles, Fake Out, Helping Hand and Protect are alternatives.
+## Dinoeon - Rock / Dragon Type
+
+HP - 105  
+ATK - 120  
+DEF - 110  
+SpATK - 55  
+SpDEF - 85  
+SPD - 80  
+BST - 555
+
+Ability - Rock Head, Strong Jaw  
+Hidden Ability - Solid Rock
+
+Spawn Locations - No natural spawn entry in this pack.
+
+Evolution Method: Use any fossil belonging to the #cobblemon:fossils item tag on Eevee.
+
+- When Eevee comes into contact with a fossil, traces of prehistoric genetic material awaken dormant traits in its unstable DNA. The resulting Dinoeon has the powerful jaws and armored scales of ancient Pokémon.
+
+- Dinoeon can sense fossils buried deep beneath the earth. They use their sturdy claws to unearth the remains, often bringing their discoveries back to the Trainer they trust.
+
+### Learnset:
+
+**Levels:**
+
+1 - Ancient Power, Tackle, Growl, Tail Whip, Sand Attack, Helping Hand  
+5 - Quick Attack  
+10 - Bite  
+15 - Rock Throw  
+20 - Scary Face  
+25 - Rock Tomb  
+30 - Dragon Breath  
+35 - Crunch  
+40 - Rock Slide  
+45 - Dragon Claw  
+50 - Iron Defense  
+55 - Double-Edge  
+60 - Stone Edge  
+65 - Earthquake  
+70 - Head Smash  
+
+**TMs:**
+
+Body Slam, Bulldoze, Crunch, Dig, Double-Edge, Dragon Claw, Dragon Tail, Earth Power, Earthquake, Endure, Facade, Fire Fang, Giga Impact, Helping Hand, High Horsepower, Hyper Beam, Ice Fang, Iron Defense, Iron Head, Iron Tail, Outrage, Protect, Rest, Roar, Rock Blast, Rock Polish, Rock Slide, Rock Tomb, Sandstorm, Scary Face, Sleep Talk, Smack Down, Stealth Rock, Stone Edge, Substitute, Swift, Take Down, Taunt, Tera Blast, Thunder Fang
 
 ---
