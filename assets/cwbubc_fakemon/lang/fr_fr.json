@@ -1,5 +1,19 @@
 {
   "cobblemon.species.dinoeon.name": "Dinoeon",
   "cobblemon.species.dinoeon.desc1": "Lorsqu'Évoli entre en contact avec un fossile, des traces de matériel génétique préhistorique réveillent des caractères enfouis dans son ADN instable. Le Dinoeon qui en résulte possède les puissantes mâchoires et les écailles cuirassées des Pokémon anciens.",
-  "cobblemon.species.dinoeon.desc2": "Dinoeon peut détecter les fossiles enfouis profondément sous terre. Il déterre ces vestiges avec ses griffes robustes et rapporte souvent ses découvertes au Dresseur en qui il a confiance."
+  "cobblemon.species.dinoeon.desc2": "Dinoeon peut détecter les fossiles enfouis profondément sous terre. Il déterre ces vestiges avec ses griffes robustes et rapporte souvent ses découvertes au Dresseur en qui il a confiance.",
+  "cobblemon.species.charpes.name": "Charpes",
+  "cobblemon.species.charpes.desc1": "Les Charpes parcourent le Nether à la recherche de pierres chaudes. Ils emmagasinent la chaleur dans les crêtes de leur dos et à la pointe de leur queue.",
+  "cobblemon.species.charpes.desc2": "Menacé, un Charpes frappe de sa queue brûlante pour affaiblir son adversaire avant de bondir sur lui. Il partage volontiers sa chaleur avec un Dresseur en qui il a confiance.",
+  "cobblemon.ui.pokedex.region.cwbubc_fakemon": "Fakemon CWBUBC",
+  "cobblemon.species.type_titan.name": "Type: Titan",
+  "cobblemon.species.typetitan.name": "Type: Titan",
+  "cobblemon.species.type:titan.name": "Type: Titan",
+  "cobblemon.species.type titan.name": "Type: Titan",
+  "cobblemon.species.cobblemon:type_titan.name": "Type: Titan",
+  "cobblemon.species.custom/type_titan.name": "Type: Titan",
+  "cobblemon.species.custom.type_titan.name": "Type: Titan",
+  "cobblemon.species.cobblemon.custom/type_titan.name": "Type: Titan",
+  "cobblemon.species.type_titan.desc1": "Après les événements de Rubis Oméga, la Team Magma a parcouru le monde à la recherche d'une puissance capable de renforcer son projet d'étendre les terres. En cherchant un nouveau quartier général, elle a capturé de nombreux Pokémon de différentes régions, trouvé la paix dans les îles d'Alola et participé à des expériences avec la Fondation Æther, découvrant les Ultra-Chimères, les réalités alternatives et bien d'autres choses. Alola était cependant trop exiguë et les factions s'y disputaient le pouvoir. La Team Magma a donc recherché un lieu plus permanent, installant finalement un petit laboratoire dans la région de Galar.",
+  "cobblemon.species.type_titan.desc2": "À Galar, la Team Magma a réuni les connaissances accumulées au fil des années : l'ADN, les effets de l'Orbe Rouge et un secret découvert sur place, une variante unique du Pokémon légendaire Sulfura. Elle l'a fusionnée de force avec un Corvaillus, alors que Sulfura connaissait Danse Pluie et tenait l'Orbe Rouge, en utilisant également divers autres ADN. Peu ont survécu aux ravages causés par le nouveau Pokémon créé dans ce laboratoire, mais il a été observé, répertorié et détruit. La Team Magma a finalement récupéré l'Orbe Rouge ; on sait peu de choses de plus, hormis le nom qu'elle lui a donné : « Type: Titan »."
 }

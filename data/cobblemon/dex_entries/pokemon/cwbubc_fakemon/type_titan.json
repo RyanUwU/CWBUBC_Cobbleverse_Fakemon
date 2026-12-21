@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:type_titan",
+  "speciesId": "cobblemon:type_titan",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": [
+        "Normal"
+      ]
+    }
+  ],
+  "variations": []
+}

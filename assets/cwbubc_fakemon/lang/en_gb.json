@@ -1,5 +1,19 @@
 {
   "cobblemon.species.dinoeon.name": "Dinoeon",
   "cobblemon.species.dinoeon.desc1": "When Eevee comes into contact with a fossil, traces of prehistoric genetic material awaken dormant traits in its unstable DNA. The resulting Dinoeon has the powerful jaws and armoured scales of ancient Pokémon.",
-  "cobblemon.species.dinoeon.desc2": "Dinoeon can sense fossils buried deep beneath the earth. They use their sturdy claws to unearth the remains, often bringing their discoveries back to the Trainer they trust."
+  "cobblemon.species.dinoeon.desc2": "Dinoeon can sense fossils buried deep beneath the earth. They use their sturdy claws to unearth the remains, often bringing their discoveries back to the Trainer they trust.",
+  "cobblemon.species.type_titan.name": "Type: Titan",
+  "cobblemon.species.type_titan.desc1": "After the events of Omega Ruby, Team Magma set off across the world in search of something to empower their goal to expand land across the world; whilst attempting to locate a new base of operations, they caught many Pokémon from different regions, found peace in the Alolan Islands, and participated in tests working in tandem with the Aether Foundation, discovering information about Ultra Beasts, alternate realities and more. Still, the Alolan Islands were too cramped, with factions vying for power. Hence, Team Magma began looking for a new, more permanent region to settle in, eventually setting up a small facility in the Galar Region",
+  "cobblemon.species.type_titan.desc2": "It was in Galar they started putting together the knowledge they had accumulated over the last few years: DNA Splicing, the effects of the Red Orb, and a small secret they had found in Galar, a unique variant of the legendary bird Moltres, forcibly fusing it with a Corviknight, with the learned move Rain Dance, whilst Moltres held the Red Orb, alongside miscellaneous other DNA. Not many survived the carnage caused by the new Pokémon created in that lab, but the Pokémon was observed, logged, and destroyed. Team Magma eventually recovered the Red Orb, but not much else is known other than the designation they gave it: 'Type: Titan'",
+  "cobblemon.species.typetitan.name": "Type: Titan",
+  "cobblemon.species.type:titan.name": "Type: Titan",
+  "cobblemon.species.type titan.name": "Type: Titan",
+  "cobblemon.species.cobblemon:type_titan.name": "Type: Titan",
+  "cobblemon.species.custom/type_titan.name": "Type: Titan",
+  "cobblemon.species.custom.type_titan.name": "Type: Titan",
+  "cobblemon.species.cobblemon.custom/type_titan.name": "Type: Titan",
+  "cobblemon.species.charpes.name": "Charpes",
+  "cobblemon.species.charpes.desc1": "Charpes roam the Nether in search of warm stone, storing heat within the ridges along their backs and the tips of their tails.",
+  "cobblemon.species.charpes.desc2": "When threatened, a Charpes lashes its heated tail to weaken its opponent before darting in for a powerful strike. When it trusts a Trainer, it will happily share its warmth.",
+  "cobblemon.ui.pokedex.region.cwbubc_fakemon": "CWBUBC Fakemon"
 }

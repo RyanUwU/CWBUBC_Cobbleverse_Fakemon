@@ -1,14 +1,4 @@
 {
-  "cobblemon.species.type_titan.name": "Type: Titan",
-  "cobblemon.species.type_titan.desc1": "After the events of Omega Ruby, Team Magma set off across the world in search of something to empower their goal to expand land across the world; whilst attempting to locate a new base of operations, they caught many Pokémon from different regions, found peace in the Alolan Islands, and participated in tests working in tandem with the Aether Foundation, discovering information about Ultra Beasts, alternate realities and more. Still, the Alolan Islands were too cramped, with factions vying for power. Hence, Team Magma began looking for a new, more permanent region to settle in, eventually setting up a small facility in the Galar Region",
-  "cobblemon.species.type_titan.desc2": "It was in Galar they started putting together the knowledge they had accumulated over the last few years: DNA Splicing, the effects of the Red Orb, and a small secret they had found in Galar, a unique variant of the legendary bird Moltres, forcibly fusing it with a Corviknight, with the learned move Rain Dance, whilst Moltres held the Red Orb, alongside miscellaneous other DNA. Not many survived the carnage caused by the new Pokémon created in that lab, but the Pokémon was observed, logged, and destroyed. Team Magma eventually recovered the Red Orb, but not much else is known other than the designation they gave it: 'Type: Titan'",
-  "cobblemon.species.typetitan.name": "Type: Titan",
-  "cobblemon.species.type:titan.name": "Type: Titan",
-  "cobblemon.species.type titan.name": "Type: Titan",
-  "cobblemon.species.cobblemon:type_titan.name": "Type: Titan",
-  "cobblemon.species.custom/type_titan.name": "Type: Titan",
-  "cobblemon.species.custom.type_titan.name": "Type: Titan",
-  "cobblemon.species.cobblemon.custom/type_titan.name": "Type: Titan",
   "cobblemon.species.spectreonee.name": "Spectreon",
   "cobblemon.species.spectreonee.desc1": "Spectreon tend to lurk in dark forests, awaiting for the day that their trainer will come back for them, Most of them aren't even aware that they have passed away, and will lurk forever.",
   "cobblemon.species.spectreonee.desc2": "When wild Spectreon meet a trainer, they are initially hostile, but if the trainer shows it cares, then Spectreon will grow an intense bond with that trainer, most Spectreon were once abandoned Eevees.",
@@ -42,9 +32,5 @@
   "cobblemon.species.evereon.name": "Evereon",
   "cobblemon.species.evereon.desc1": "When an Eevee has trained against the masters of every element, its genetic code is able to find itself capable of becoming anything, but sometimes.. very rarely.. that Eevee can become everything.",
   "cobblemon.species.evereon.desc2": "Evereon, only known through mythos, recently has made a reappearance in modern-day society, after a very strong Eevee was able to train and take on its evolutionary counterparts, rebirthing the legend into the Eevees soul, evolving it into Evereon.",
-  "cobblemon.ui.pokedex.region.extraeeveelutions": "Extra Eeveelutions",
-  "cobblemon.species.charpes.name": "Charpes",
-  "cobblemon.species.charpes.desc1": "Charpes roam the Nether in search of warm stone, storing heat within the ridges along their backs and the tips of their tails.",
-  "cobblemon.species.charpes.desc2": "When threatened, a Charpes lashes its heated tail to weaken its opponent before darting in for a powerful strike. When it trusts a Trainer, it will happily share its warmth.",
-  "cobblemon.ui.pokedex.region.cwbubc_fakemon": "CWBUBC Fakemon"
+  "cobblemon.ui.pokedex.region.extraeeveelutions": "Extra Eeveelutions"
 }

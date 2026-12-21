@@ -1,6 +1,10 @@
 # CWBUBC Cobbleverse Fakemon
 
-Reference for 14 custom Pokémon. Dinoeon is a CWBUBC Fakemon; the Extra Eeveelutions content is included for server compatibility.
+Reference for the 14 custom Pokémon included in this combined server pack.
+
+**CWBUBC Fakemon (3):** Type: Titan, Charpes and Dinoeon.
+
+**Extra Eeveelutions (11):** Acideon, Aereon, Automeon, Champeon, Dungeon, Eeveeon, Evereon, Hiveon, Minereon, Spectreon and Wyveon. These are third-party Pokémon included for server compatibility.
 
 ## Acideon - Poison Type
 
