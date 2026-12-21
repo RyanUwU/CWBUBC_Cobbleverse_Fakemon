@@ -1,0 +1,118 @@
+{
+  "implemented": true,
+  "name": "dinoeon",
+  "nationalPokedexNumber": 2028,
+  "primaryType": "rock",
+  "secondaryType": "dragon",
+  "abilities": [
+    "rockhead",
+    "strongjaw",
+    "h:solidrock"
+  ],
+  "baseStats": {
+    "hp": 105,
+    "attack": 120,
+    "defence": 110,
+    "special_attack": 55,
+    "special_defence": 85,
+    "speed": 80
+  },
+  "behaviour": {
+    "moving": {
+      "canLook": true
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.875,
+  "shoulderMountable": false,
+  "forms": [],
+  "baseExperienceYield": 184,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 35,
+  "eggGroups": [
+    "field"
+  ],
+  "moves": [
+    "1:ancientpower",
+    "1:tackle",
+    "1:growl",
+    "1:tailwhip",
+    "1:sandattack",
+    "1:helpinghand",
+    "5:quickattack",
+    "10:bite",
+    "15:rockthrow",
+    "20:scaryface",
+    "25:rocktomb",
+    "30:dragonbreath",
+    "35:crunch",
+    "40:rockslide",
+    "45:dragonclaw",
+    "50:irondefense",
+    "55:doubleedge",
+    "60:stoneedge",
+    "65:earthquake",
+    "70:headsmash",
+    "tm:bodyslam",
+    "tm:bulldoze",
+    "tm:crunch",
+    "tm:dig",
+    "tm:doubleedge",
+    "tm:dragonclaw",
+    "tm:dragontail",
+    "tm:earthpower",
+    "tm:earthquake",
+    "tm:endure",
+    "tm:facade",
+    "tm:firefang",
+    "tm:gigaimpact",
+    "tm:helpinghand",
+    "tm:highhorsepower",
+    "tm:hyperbeam",
+    "tm:icefang",
+    "tm:irondefense",
+    "tm:ironhead",
+    "tm:irontail",
+    "tm:outrage",
+    "tm:protect",
+    "tm:rest",
+    "tm:roar",
+    "tm:rockblast",
+    "tm:rockpolish",
+    "tm:rockslide",
+    "tm:rocktomb",
+    "tm:sandstorm",
+    "tm:scaryface",
+    "tm:sleeptalk",
+    "tm:smackdown",
+    "tm:stealthrock",
+    "tm:stoneedge",
+    "tm:substitute",
+    "tm:swift",
+    "tm:takedown",
+    "tm:taunt",
+    "tm:terablast",
+    "tm:thunderfang"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.dinoeon.desc1",
+    "cobblemon.species.dinoeon.desc2"
+  ],
+  "preEvolution": "eevee",
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 1.0,
+    "height": 1.25,
+    "fixed": false
+  },
+  "baseFriendship": 35,
+  "evYield": {
+    "attack": 2
+  },
+  "height": 12,
+  "weight": 650,
+  "evolutions": []
+}

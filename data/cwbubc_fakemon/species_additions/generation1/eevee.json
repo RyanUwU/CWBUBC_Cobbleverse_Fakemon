@@ -1,0 +1,16 @@
+{
+  "target": "cobblemon:eevee",
+  "evolutions": [
+    {
+      "id": "eevee_dinoeon",
+      "variant": "item_interact",
+      "result": "dinoeon",
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "ancientpower"
+      ],
+      "requirements": [],
+      "requiredContext": "#cobblemon:fossils"
+    }
+  ]
+}
